@@ -4,8 +4,8 @@ Descripción del cliente
 Misión
 Visión
 Objetivos institucionales
-Objetivo del proyecto
-Requerimientos Generales
+## Objetivo del proyecto
+## Requerimientos Generales
 Back-end
 Front-end
-Usuarios
+## Usuarios
