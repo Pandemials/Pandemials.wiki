@@ -4,18 +4,8 @@ Lafuente Alejandro
 
 Miranda Johselyne
 
-# Descripción del proyecto
-* Documentación sobre el proyecto
-* Introducción
-* Descripción del cliente 
-* Misión
-* Visión
-* Objetivos institucionales
-* Objetivo del proyecto
-* Requerimientos Generales
-* Usuarios
-# Casos de Uso:
-*  Intro
-* Casos de uso
-# Mockups:
-# Arquitectura de Software:
+1. https://github.com/Pandemials/Pandemials/wiki/Descripci%C3%B3n-del-proyecto
+2. https://github.com/Pandemials/Pandemials/wiki/Casos-de-Uso
+3. https://github.com/Pandemials/Pandemials/wiki/Mockups
+4. https://github.com/Pandemials/Pandemials/wiki/Arquitectura-de-Software
+
