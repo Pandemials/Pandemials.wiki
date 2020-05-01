@@ -1,8 +1,10 @@
 ![logoupbjpg-ef7c906040](https://user-images.githubusercontent.com/49239482/80708992-94030f00-8aba-11ea-91c6-3dd103df8b5f.jpg)
-# Estudiantes:
-* Lafuente Alejandro
 
-* Miranda Johselyne
+Estudiantes:
+
+Lafuente Alejandro
+
+Miranda Johselyne
 
 1. [Descripción del Proyecto](https://github.com/Pandemials/Pandemials/wiki/Descripci%C3%B3n-del-proyecto)
 2. [Casos de Uso](https://github.com/Pandemials/Pandemials/wiki/Casos-de-Uso)
