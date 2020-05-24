@@ -11,6 +11,7 @@ Miranda Johselyne
 3. [Mockups](https://github.com/Pandemials/Pandemials/wiki/3.-Mockups)
 4. [Arquitectura de Software](https://github.com/Pandemials/Pandemials/wiki/4.-Arquitectura-de-Software)
 5. [Scrum](https://github.com/Pandemials/Pandemials/wiki/5.-Scrum)
+[Home Wiki](https://github.com/Pandemials/Pandemials/wiki)
 
 
 
